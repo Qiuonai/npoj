@@ -10,6 +10,8 @@ Bangladesh (Reg. No. S-12372/2026). For humanity, for every future.
 - All images served as real files from `img/` (WebP)
 - SEO: unique titles + meta descriptions, canonical URLs, Open Graph, NGO
   JSON-LD, `sitemap.xml`, `robots.txt`
+- Donation UX: 3-step giving explainer, programme-designated giving, monthly
+  standing-order guidance, proof-of-gift promise, mobile donate bar
 
 ## Deploy
 
@@ -26,4 +28,4 @@ first line of `.htaccess` reads `DirectoryIndex index.html`.
 ## Canonical domain
 
 Canonical URLs and `og:image` point at `https://www.sjumt.org/` — the trust's
-production domain. Update `build_sjumt_v3.py` and rebuild if that changes.
+production domain.
