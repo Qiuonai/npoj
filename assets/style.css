@@ -280,15 +280,17 @@ ul.ck li::before{content:'\u2726';position:absolute;left:0;top:1px;color:var(--t
 .field-strip a{display:block;border-radius:var(--r-sm);overflow:hidden;box-shadow:var(--shadow-sm);position:relative;transition:transform .2s,box-shadow .2s}
 .field-strip a:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
 .field-strip img{aspect-ratio:4/3.2;object-fit:cover;width:100%;height:100%;object-position:50% 22%}
-.field-strip a:nth-child(5) img{object-position:50% 6%}
 .field-strip .fcap{position:absolute;inset:auto 0 0 0;padding:20px 12px 10px;background:linear-gradient(transparent,rgba(7,39,31,.78));color:#fff;font:700 .72rem/1.3 var(--sans);letter-spacing:.06em}
 
-/* ---------- tier chips (closing band) ---------- */
-.tier-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px auto 22px;max-width:760px}
+/* ---------- tier cards (closing band) ---------- */
+.tier-lbl{font:700 .68rem/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.6);margin:18px 0 8px}
+.tier-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 auto;max-width:760px}
 .tier-row a{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:var(--r-sm);padding:14px 18px;text-decoration:none;color:#fff;transition:background .2s,border-color .2s}
 .tier-row a:hover{background:rgba(232,162,60,.18);border-color:var(--gold)}
 .tier-row b{font-family:var(--disp);font-size:1.3rem;color:var(--gold);display:block}
 .tier-row span{font-size:.82rem;color:rgba(255,255,255,.8)}
+.tier-row a.taka{border-color:rgba(232,162,60,.5)}
+.tier-row a.taka b{color:#fff}
 
 /* ---------- giving details (donate extras) ---------- */
 .give-details{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
@@ -328,7 +330,8 @@ body.has-mbar .site-footer{padding-bottom:64px}
   .step::after{display:none}
   .field-strip{grid-template-columns:repeat(2,1fr)}
   .field-strip a:nth-child(5){display:none}
-  .tier-row{grid-template-columns:1fr}
+  .tier-row{grid-template-columns:repeat(2,1fr);gap:10px}
+  .tier-row a{padding:12px 14px}
   .give-details{grid-template-columns:1fr}
   .pager{flex-direction:column}
   .pager a.next{text-align:left}
@@ -336,6 +339,8 @@ body.has-mbar .site-footer{padding-bottom:64px}
 }
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
 [id]{scroll-margin-top:90px}
+/* portrait photo of mother & child — keep faces in frame in every crop (strip, cards, article heroes) */
+img[src*="maternal-newborn"]{object-position:50% 8%}
 
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto}
