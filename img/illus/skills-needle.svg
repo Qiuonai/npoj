@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Embroidery hoop with a stitched shapla and needle">
+  <path d="M80 10C116 8 148 34 152 72C156 110 132 144 92 150C52 156 18 132 10 96C2 60 40 13 80 10Z" fill="#E4F0E7"/>
+  <circle cx="78" cy="86" r="42" fill="#FBF8F1" stroke="#0F4C45" stroke-width="3" stroke-dasharray="8 6"/>
+  <circle cx="78" cy="86" r="32" fill="#CFE5DA" stroke="#0F4C45" stroke-width="2.4"/>
+  <g transform="translate(31,39) scale(0.39)">
+    <g fill="none" stroke="#0F4C45" stroke-width="7" stroke-dasharray="13 10" stroke-linecap="round">
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(0 60 60)"/>
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(45 60 60)"/>
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(90 60 60)"/>
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(135 60 60)"/>
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(180 60 60)"/>
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(225 60 60)"/>
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(270 60 60)"/>
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(315 60 60)"/>
+    </g>
+    <circle cx="60" cy="60" r="14" fill="#E3A62A"/>
+  </g>
+  <line x1="130" y1="52" x2="106" y2="72" stroke="#17302B" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="129" cy="50" r="3.4" fill="#17302B"/>
+  <path d="M128 54C112 64 92 74 76 88" fill="none" stroke="#E3A62A" stroke-width="2.6" stroke-dasharray="6 5" stroke-linecap="round"/>
+  <g transform="translate(38,34)"><line x1="-6" y1="-6" x2="6" y2="6" stroke="#E3A62A" stroke-width="3"/><line x1="6" y1="-6" x2="-6" y2="6" stroke="#E3A62A" stroke-width="3"/></g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Mother holding her baby">
+  <path d="M80 10C116 8 148 34 152 72C156 110 132 144 92 150C52 156 18 132 10 96C2 60 40 13 80 10Z" fill="#E4F0E7"/>
+  <circle cx="80" cy="52" r="17" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.8"/>
+  <path d="M63 48C63 34 76 28 87 32C94 35 97 41 96 48C90 39 72 39 63 48Z" fill="#17302B"/>
+  <circle cx="99" cy="36" r="8" fill="#17302B"/>
+  <path d="M58 138C58 104 66 88 80 88C94 88 102 104 102 138Z" fill="#8FC7AE" stroke="#0F4C45" stroke-width="2.8" stroke-linejoin="round"/>
+  <rect x="66" y="82" width="28" height="26" rx="12" fill="#CFE5DA" stroke="#0F4C45" stroke-width="2.4"/>
+  <circle cx="80" cy="92" r="10" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.2"/>
+  <path d="M71 89C71 83 77 80 82 82C87 84 89 87 88 90C84 86 75 86 71 89Z" fill="#17302B"/>
+  <path d="M60 96C64 104 70 108 78 108" fill="none" stroke="#0F4C45" stroke-width="2.6" stroke-dasharray="5 4" stroke-linecap="round"/>
+  <path d="M100 96C96 104 90 108 82 108" fill="none" stroke="#0F4C45" stroke-width="2.6" stroke-dasharray="5 4" stroke-linecap="round"/>
+  <path d="M74 122L86 122" stroke="#FBF8F1" stroke-width="2.4" stroke-dasharray="4 4" stroke-linecap="round"/>
+  <g transform="translate(112,66)"><line x1="-6" y1="-6" x2="6" y2="6" stroke="#E3A62A" stroke-width="3"/><line x1="6" y1="-6" x2="-6" y2="6" stroke="#E3A62A" stroke-width="3"/></g>
+  <g transform="translate(42,112)"><line x1="-5" y1="-5" x2="5" y2="5" stroke="#E3A62A" stroke-width="2.6"/><line x1="5" y1="-5" x2="-5" y2="5" stroke="#E3A62A" stroke-width="2.6"/></g>
+</svg>

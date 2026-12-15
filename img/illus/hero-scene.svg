@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 760" role="img" aria-label="Stitched illustration of a village: children walking to a schoolhouse past a pond of shapla flowers">
+  <defs>
+    <path id="petalL" d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z"/>
+    <path id="petalS" d="M60 56C51 48 50 34 60 22C70 34 69 48 60 56Z"/>
+    <g id="shapla">
+      <use href="#petalL" transform="rotate(0 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#petalL" transform="rotate(45 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#petalL" transform="rotate(90 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#petalL" transform="rotate(135 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#petalL" transform="rotate(180 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#petalL" transform="rotate(225 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#petalL" transform="rotate(270 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#petalL" transform="rotate(315 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="60" cy="60" r="14" fill="#E3A62A"/>
+    </g>
+  </defs>
+
+  <!-- backdrop blob -->
+  <path d="M446 22C610 10 790 92 838 236C884 374 852 540 724 640C600 736 380 752 232 690C90 630 26 500 34 356C42 214 176 40 446 22Z" fill="#E4F0E7"/>
+
+  <!-- sun with stitched rays -->
+  <g>
+    <circle cx="762" cy="118" r="40" fill="#E3A62A"/>
+    <g stroke="#0F4C45" stroke-width="3.4" stroke-dasharray="8 6" stroke-linecap="round">
+      <line x1="762" y1="58" x2="762" y2="34"/>
+      <line x1="762" y1="178" x2="762" y2="202"/>
+      <line x1="702" y1="118" x2="678" y2="118"/>
+      <line x1="822" y1="118" x2="846" y2="118"/>
+      <line x1="719" y1="75" x2="702" y2="58"/>
+      <line x1="805" y1="75" x2="822" y2="58"/>
+      <line x1="719" y1="161" x2="702" y2="178"/>
+      <line x1="805" y1="161" x2="822" y2="178"/>
+    </g>
+  </g>
+
+  <!-- clouds -->
+  <g fill="#FBF8F1" stroke="#0F4C45" stroke-width="3" stroke-dasharray="9 7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 150C112 128 130 110 152 116C158 96 188 92 202 108C222 100 244 114 242 134C258 138 260 158 246 164L136 166C120 166 114 160 120 150Z"/>
+    <path d="M520 84C514 66 530 50 550 56C556 38 584 34 596 50C614 42 634 56 632 74C646 78 648 96 636 102L530 102C516 102 512 94 520 84Z" opacity=".9"/>
+  </g>
+
+  <!-- birds -->
+  <g stroke="#0F4C45" stroke-width="3" stroke-dasharray="7 5" stroke-linecap="round" fill="none">
+    <path d="M356 130C364 120 374 120 382 130C390 120 400 120 408 130"/>
+    <path d="M300 190C306 182 314 182 320 190C326 182 334 182 340 190"/>
+  </g>
+
+  <!-- back hill -->
+  <path d="M40 560C180 470 330 448 470 470C610 492 740 540 860 520L860 760L40 760Z" fill="#CFE5DA" opacity=".55"/>
+  <!-- front ground -->
+  <path d="M20 600C200 560 420 548 620 566C720 575 800 590 866 606L866 760L20 760Z" fill="#CFE5DA"/>
+  <path d="M20 600C200 560 420 548 620 566C720 575 800 590 866 606" fill="none" stroke="#0F4C45" stroke-width="3.4" stroke-dasharray="10 8" stroke-linecap="round"/>
+
+  <!-- walking path -->
+  <path d="M300 700C380 660 470 630 560 612" fill="none" stroke="#E3A62A" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+
+  <!-- tree -->
+  <g>
+    <path d="M172 584C170 520 166 470 160 430" fill="none" stroke="#17302B" stroke-width="10" stroke-linecap="round"/>
+    <path d="M162 470C180 452 196 446 214 442" fill="none" stroke="#17302B" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="160" cy="380" r="66" fill="#0F4C45"/>
+    <circle cx="106" cy="420" r="44" fill="#0F4C45"/>
+    <circle cx="218" cy="414" r="48" fill="#0F4C45"/>
+    <g stroke="#FBF8F1" stroke-width="2.6" stroke-dasharray="6 6" stroke-linecap="round" fill="none" opacity=".8">
+      <path d="M128 372C142 360 166 356 188 366"/>
+      <path d="M120 400C140 392 170 390 196 398"/>
+      <path d="M150 344C162 336 180 336 196 344"/>
+    </g>
+    <circle cx="136" cy="352" r="7" fill="#E3A62A"/>
+    <circle cx="196" cy="376" r="7" fill="#E3A62A"/>
+    <circle cx="118" cy="412" r="7" fill="#E3A62A"/>
+  </g>
+
+  <!-- schoolhouse -->
+  <g>
+    <rect x="470" y="430" width="240" height="140" fill="#FBF8F1" stroke="#0F4C45" stroke-width="3.4" stroke-dasharray="10 8" stroke-linejoin="round"/>
+    <path d="M452 434L590 356L728 434Z" fill="#0F4C45"/>
+    <path d="M452 434L590 356L728 434" fill="none" stroke="#0F4C45" stroke-width="3.4" stroke-dasharray="10 8" stroke-linejoin="round" opacity="0"/>
+    <g stroke="#FBF8F1" stroke-width="2.4" stroke-dasharray="6 6" stroke-linecap="round">
+      <path d="M470 428L590 366"/>
+      <path d="M710 428L590 366"/>
+    </g>
+    <rect x="560" y="490" width="60" height="80" fill="#E3A62A" stroke="#0F4C45" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="606" cy="532" r="4" fill="#0F4C45"/>
+    <rect x="492" y="462" width="40" height="36" fill="#CFE5DA" stroke="#0F4C45" stroke-width="3" stroke-linejoin="round"/>
+    <line x1="512" y1="462" x2="512" y2="498" stroke="#0F4C45" stroke-width="2.4"/>
+    <line x1="492" y1="480" x2="532" y2="480" stroke="#0F4C45" stroke-width="2.4"/>
+    <rect x="648" y="462" width="40" height="36" fill="#CFE5DA" stroke="#0F4C45" stroke-width="3" stroke-linejoin="round"/>
+    <line x1="668" y1="462" x2="668" y2="498" stroke="#0F4C45" stroke-width="2.4"/>
+    <line x1="648" y1="480" x2="688" y2="480" stroke="#0F4C45" stroke-width="2.4"/>
+    <!-- bell flag -->
+    <line x1="590" y1="356" x2="590" y2="312" stroke="#17302B" stroke-width="4" stroke-linecap="round"/>
+    <path d="M590 312L636 324L590 338Z" fill="#E3A62A"/>
+    <circle cx="590" cy="308" r="6" fill="#0F4C45"/>
+  </g>
+
+  <!-- children walking -->
+  <!-- girl with backpack -->
+  <g>
+    <circle cx="322" cy="482" r="16" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.8"/>
+    <path d="M306 478C306 464 318 458 328 461C336 463 339 470 338 478C332 470 314 470 306 478Z" fill="#17302B"/>
+    <circle cx="338" cy="466" r="7.5" fill="#17302B"/>
+    <line x1="312" y1="560" x2="310" y2="586" stroke="#0F4C45" stroke-width="3" stroke-dasharray="5 4" stroke-linecap="round"/>
+    <line x1="334" y1="560" x2="336" y2="586" stroke="#0F4C45" stroke-width="3" stroke-dasharray="5 4" stroke-linecap="round"/>
+    <ellipse cx="309" cy="592" rx="8" ry="4.5" fill="#17302B"/>
+    <ellipse cx="337" cy="592" rx="8" ry="4.5" fill="#17302B"/>
+    <path d="M306 500C306 494 313 491 322 491C331 491 338 494 338 500C341 522 343 542 346 558C330 566 314 566 298 558C301 542 303 522 306 500Z" fill="#8FC7AE" stroke="#0F4C45" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M310 518L334 518M311 532L333 532M303 550L341 550" stroke="#FBF8F1" stroke-width="2.4" stroke-dasharray="4 5" stroke-linecap="round"/>
+    <path d="M337 512C347 518 352 528 350 540" fill="none" stroke="#0F4C45" stroke-width="2.8" stroke-dasharray="5 4" stroke-linecap="round"/>
+    <circle cx="350" cy="545" r="5.5" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.4"/>
+    <path d="M307 506C298 510 293 518 293 528" fill="none" stroke="#0F4C45" stroke-width="2.8" stroke-dasharray="5 4" stroke-linecap="round"/>
+    <circle cx="293" cy="532" r="5.5" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.4"/>
+    <rect x="284" y="498" width="17" height="30" rx="7" fill="#E3A62A" stroke="#0F4C45" stroke-width="2.4"/>
+    <line x1="286" y1="508" x2="299" y2="508" stroke="#0F4C45" stroke-width="2" stroke-dasharray="3 3"/>
+  </g>
+  <!-- boy with book -->
+  <g>
+    <circle cx="408" cy="496" r="15" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.8"/>
+    <path d="M393 492C393 480 403 475 412 477C419 479 423 485 423 492C417 485 401 485 393 492Z" fill="#17302B"/>
+    <line x1="400" y1="546" x2="398" y2="576" stroke="#17302B" stroke-width="9" stroke-linecap="round"/>
+    <line x1="416" y1="546" x2="418" y2="576" stroke="#17302B" stroke-width="9" stroke-linecap="round"/>
+    <line x1="400" y1="548" x2="398" y2="576" stroke="#FBF8F1" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round" opacity=".55"/>
+    <line x1="416" y1="548" x2="418" y2="576" stroke="#FBF8F1" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round" opacity=".55"/>
+    <ellipse cx="397" cy="582" rx="8" ry="4.5" fill="#17302B"/>
+    <ellipse cx="419" cy="582" rx="8" ry="4.5" fill="#17302B"/>
+    <rect x="392" y="510" width="32" height="38" rx="9" fill="#E3A62A" stroke="#0F4C45" stroke-width="2.8"/>
+    <path d="M396 522L420 522" stroke="#0F4C45" stroke-width="2.2" stroke-dasharray="4 4" stroke-linecap="round"/>
+    <path d="M392 522C384 528 380 536 382 546" fill="none" stroke="#0F4C45" stroke-width="2.8" stroke-dasharray="5 4" stroke-linecap="round"/>
+    <circle cx="383" cy="551" r="5.5" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.4"/>
+    <path d="M424 522C432 528 436 534 437 542" fill="none" stroke="#0F4C45" stroke-width="2.8" stroke-dasharray="5 4" stroke-linecap="round"/>
+    <path d="M437 540L414 552" stroke="#17302B" stroke-width="3" stroke-linecap="round"/>
+    <rect x="392" y="546" width="26" height="20" rx="3" fill="#CFE5DA" stroke="#0F4C45" stroke-width="2.6"/>
+    <line x1="405" y1="546" x2="405" y2="566" stroke="#0F4C45" stroke-width="2.2"/>
+    <line x1="397" y1="553" x2="413" y2="553" stroke="#0F4C45" stroke-width="1.8" stroke-dasharray="3 3"/>
+  </g>
+  <!-- small girl -->
+  <g>
+    <circle cx="256" cy="528" r="13" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.6"/>
+    <path d="M243 524C243 513 252 508 260 511C266 513 269 518 268 525C263 518 250 518 243 524Z" fill="#17302B"/>
+    <circle cx="245" cy="512" r="6" fill="#17302B"/>
+    <circle cx="267" cy="516" r="6" fill="#17302B"/>
+    <line x1="249" y1="584" x2="248" y2="602" stroke="#0F4C45" stroke-width="2.8" stroke-dasharray="4 4" stroke-linecap="round"/>
+    <line x1="264" y1="584" x2="265" y2="602" stroke="#0F4C45" stroke-width="2.8" stroke-dasharray="4 4" stroke-linecap="round"/>
+    <ellipse cx="247" cy="607" rx="7" ry="4" fill="#17302B"/>
+    <ellipse cx="266" cy="607" rx="7" ry="4" fill="#17302B"/>
+    <path d="M242 546C242 541 248 538 256 538C264 538 270 541 270 546C272 562 273 572 276 582C263 589 249 589 236 582C239 572 240 562 242 546Z" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M240 574L272 574" stroke="#E3A62A" stroke-width="2.4" stroke-dasharray="4 4" stroke-linecap="round"/>
+    <path d="M243 554L269 554" stroke="#8FC7AE" stroke-width="2.2" stroke-dasharray="4 4" stroke-linecap="round"/>
+    <path d="M243 548C236 552 232 558 232 566" fill="none" stroke="#0F4C45" stroke-width="2.6" stroke-dasharray="4 4" stroke-linecap="round"/>
+    <circle cx="231" cy="570" r="5" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.2"/>
+    <path d="M269 548C276 552 280 558 280 566" fill="none" stroke="#0F4C45" stroke-width="2.6" stroke-dasharray="4 4" stroke-linecap="round"/>
+    <circle cx="281" cy="570" r="5" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.2"/>
+  </g>
+
+  <!-- pond with shapla -->
+  <g>
+    <path d="M60 700C60 676 120 660 200 660C280 660 340 676 340 700C340 724 280 740 200 740C120 740 60 724 60 700Z" fill="#8FC7AE" opacity=".55"/>
+    <path d="M60 700C60 676 120 660 200 660C280 660 340 676 340 700" fill="none" stroke="#0F4C45" stroke-width="3.4" stroke-dasharray="10 8" stroke-linecap="round"/>
+    <g transform="translate(96,652) scale(0.42)"><use href="#shapla"/></g>
+    <g transform="translate(176,668) scale(0.36)"><use href="#shapla"/></g>
+    <g transform="translate(252,650) scale(0.3)"><use href="#shapla"/></g>
+    <path d="M84 716C120 726 180 728 230 720" stroke="#FBF8F1" stroke-width="2.6" stroke-dasharray="6 7" stroke-linecap="round" fill="none" opacity=".8"/>
+  </g>
+
+  <!-- x-stitch sparkles -->
+  <g stroke-linecap="round">
+    <g transform="translate(452,268)"><line x1="-7" y1="-7" x2="7" y2="7" stroke="#E3A62A" stroke-width="3"/><line x1="7" y1="-7" x2="-7" y2="7" stroke="#E3A62A" stroke-width="3"/></g>
+    <g transform="translate(90,300)"><line x1="-6" y1="-6" x2="6" y2="6" stroke="#0F4C45" stroke-width="2.6"/><line x1="6" y1="-6" x2="-6" y2="6" stroke="#0F4C45" stroke-width="2.6"/></g>
+    <g transform="translate(808,320)"><line x1="-6" y1="-6" x2="6" y2="6" stroke="#0F4C45" stroke-width="2.6"/><line x1="6" y1="-6" x2="-6" y2="6" stroke="#0F4C45" stroke-width="2.6"/></g>
+    <g transform="translate(660,258)"><line x1="-5" y1="-5" x2="5" y2="5" stroke="#8FC7AE" stroke-width="3"/><line x1="5" y1="-5" x2="-5" y2="5" stroke="#8FC7AE" stroke-width="3"/></g>
+  </g>
+</svg>

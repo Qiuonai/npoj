@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A stack of folded winter blankets with a warm mug of tea — the Winter Warmth appeal">
+  <path d="M100 12C138 10 172 36 178 74C184 114 158 148 118 154C76 160 34 136 24 98C14 58 52 14 100 12Z" fill="#F7E8CB"/>
+  <g stroke="#0F4C45" stroke-width="2.8" stroke-dasharray="7 5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="50" y="116" width="102" height="27" rx="11" fill="#FBF8F1"/>
+    <rect x="58" y="90" width="90" height="27" rx="11" fill="#FBF8F1"/>
+    <rect x="54" y="64" width="94" height="27" rx="11" fill="#FBF8F1"/>
+  </g>
+  <g stroke="#0F4C45" stroke-width="1.8" stroke-dasharray="3 4" stroke-linecap="round">
+    <path d="M132 116L132 143"/>
+    <path d="M126 90L126 117"/>
+    <path d="M128 64L128 91"/>
+  </g>
+  <g stroke="#E3A62A" stroke-width="3.4" stroke-linecap="round">
+    <path d="M64 121L64 138"/>
+    <path d="M72 95L72 112"/>
+    <path d="M68 69L68 86"/>
+  </g>
+  <g stroke="#0F4C45" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M156 122L172 122L172 140L156 140L156 122Z" fill="#FBF8F1"/>
+    <path d="M172 126C179 126 179 136 172 136" fill="none"/>
+  </g>
+  <g stroke="#0F4C45" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round" fill="none">
+    <path d="M162 116C161 112 163 110 162 106"/>
+    <path d="M168 117C167 113 169 111 168 107"/>
+  </g>
+  <g stroke="#0F4C45" stroke-width="2" stroke-linecap="round">
+    <path d="M44 46L44 58"/>
+    <path d="M38 52L50 52"/>
+    <path d="M39.5 47.5L48.5 56.5"/>
+    <path d="M48.5 47.5L39.5 56.5"/>
+  </g>
+  <g fill="#E3A62A">
+    <path d="M148 44L150.4 50.1L156.5 52.5L150.4 54.9L148 61L145.6 54.9L139.5 52.5L145.6 50.1Z"/>
+    <path d="M76 30L77.6 34.1L81.7 35.7L77.6 37.3L76 41.4L74.4 37.3L70.3 35.7L74.4 34.1Z"/>
+    <path d="M30 132L31.6 136.1L35.7 137.7L31.6 139.3L30 143.4L28.4 139.3L24.3 137.7L28.4 136.1Z"/>
+  </g>
+  <g stroke="#0F4C45" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round" fill="none">
+    <path d="M44 160L66 160"/>
+    <path d="M110 164L132 164"/>
+  </g>
+</svg>

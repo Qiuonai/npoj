@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Envelope with a heart seal">
+  <path d="M80 10C116 8 148 34 152 72C156 110 132 144 92 150C52 156 18 132 10 96C2 60 40 13 80 10Z" fill="#E4F0E7"/>
+  <rect x="34" y="62" width="92" height="62" rx="10" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.8" stroke-dasharray="7 5"/>
+  <path d="M36 66L80 98L124 66" fill="none" stroke="#0F4C45" stroke-width="2.8" stroke-dasharray="7 5" stroke-linejoin="round"/>
+  <path d="M66 30C68 26 74 25 77 29C80 25 86 26 88 30C90 34 86 39 77 44C68 39 64 34 66 30Z" fill="#E3A62A"/>
+  <g stroke="#0F4C45" stroke-width="2.2" stroke-dasharray="4 4" stroke-linecap="round">
+    <line x1="100" y1="26" x2="112" y2="26"/>
+    <line x1="104" y1="36" x2="118" y2="36"/>
+    <line x1="44" y1="30" x2="56" y2="30"/>
+  </g>
+  <g transform="translate(118,116)"><line x1="-6" y1="-6" x2="6" y2="6" stroke="#E3A62A" stroke-width="3"/><line x1="6" y1="-6" x2="-6" y2="6" stroke="#E3A62A" stroke-width="3"/></g>
+  <g transform="translate(36,110)"><line x1="-5" y1="-5" x2="5" y2="5" stroke="#8FC7AE" stroke-width="3"/><line x1="5" y1="-5" x2="-5" y2="5" stroke="#8FC7AE" stroke-width="3"/></g>
+</svg>

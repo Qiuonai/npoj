@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Festival bunting with shapla flags">
+  <path d="M80 10C116 8 148 34 152 72C156 110 132 144 92 150C52 156 18 132 10 96C2 60 40 13 80 10Z" fill="#E4F0E7"/>
+  <path d="M14 48C46 70 114 70 146 48" fill="none" stroke="#0F4C45" stroke-width="2.8" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <path d="M30 58L44 88L58 62Z" fill="#8FC7AE" stroke="#0F4C45" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M62 66L76 96L90 68Z" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.4" stroke-linejoin="round"/>
+  <g transform="translate(66,66) scale(0.16)">
+    <g fill="none" stroke="#0F4C45" stroke-width="10" stroke-dasharray="16 12" stroke-linecap="round">
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(0 60 60)"/>
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(45 60 60)"/>
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(90 60 60)"/>
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(135 60 60)"/>
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(180 60 60)"/>
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(225 60 60)"/>
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(270 60 60)"/>
+      <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(315 60 60)"/>
+    </g>
+    <circle cx="60" cy="60" r="18" fill="#E3A62A"/>
+  </g>
+  <path d="M94 68L108 98L122 72Z" fill="#E3A62A" stroke="#0F4C45" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M126 62L140 92L154 64Z" fill="#CFE5DA" stroke="#0F4C45" stroke-width="2.4" stroke-linejoin="round" transform="translate(-14,0)"/>
+  <g stroke-linecap="round">
+    <g transform="translate(30,106)"><line x1="-6" y1="-6" x2="6" y2="6" stroke="#E3A62A" stroke-width="3"/><line x1="6" y1="-6" x2="-6" y2="6" stroke="#E3A62A" stroke-width="3"/></g>
+    <g transform="translate(126,110)"><line x1="-5" y1="-5" x2="5" y2="5" stroke="#8FC7AE" stroke-width="3"/><line x1="5" y1="-5" x2="-5" y2="5" stroke="#8FC7AE" stroke-width="3"/></g>
+    <g transform="translate(80,124)"><line x1="-5" y1="-5" x2="5" y2="5" stroke="#0F4C45" stroke-width="2.6"/><line x1="5" y1="-5" x2="-5" y2="5" stroke="#0F4C45" stroke-width="2.6"/></g>
+  </g>
+</svg>

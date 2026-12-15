@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Two people in conversation with speech bubbles">
+  <path d="M80 10C116 8 148 34 152 72C156 110 132 144 92 150C52 156 18 132 10 96C2 60 40 13 80 10Z" fill="#E4F0E7"/>
+  <rect x="22" y="22" width="56" height="34" rx="14" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.8" stroke-dasharray="6 5"/>
+  <path d="M44 56L40 66L54 56" fill="#FBF8F1"/>
+  <path d="M44 56L40 66L54 56" fill="none" stroke="#0F4C45" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M40 34C42 30 47 29 50 33C53 29 58 30 60 34C62 38 58 43 50 47C42 43 38 38 40 34Z" fill="#E3A62A"/>
+  <circle cx="56" cy="100" r="13" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.6"/>
+  <path d="M44 96C44 86 52 82 60 84C66 86 68 91 68 96C62 90 50 90 44 96Z" fill="#17302B"/>
+  <path d="M42 134C44 116 50 112 56 112C62 112 68 116 70 134Z" fill="#8FC7AE" stroke="#0F4C45" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="96" y="58" width="48" height="30" rx="12" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.8" stroke-dasharray="6 5"/>
+  <path d="M112 88L108 98L122 88" fill="#FBF8F1"/>
+  <path d="M112 88L108 98L122 88" fill="none" stroke="#0F4C45" stroke-width="2.4" stroke-linejoin="round"/>
+  <g stroke="#0F4C45" stroke-width="2.2" stroke-dasharray="4 4" stroke-linecap="round">
+    <line x1="106" y1="68" x2="134" y2="68"/>
+    <line x1="106" y1="76" x2="126" y2="76"/>
+  </g>
+  <circle cx="102" cy="132" r="13" fill="#FBF8F1" stroke="#0F4C45" stroke-width="2.6"/>
+  <path d="M90 128C90 118 98 114 106 116C112 118 114 123 114 128C108 122 96 122 90 128Z" fill="#17302B"/>
+  <path d="M88 152C90 136 96 130 102 130C108 130 114 136 116 152Z" fill="#E3A62A" stroke="#0F4C45" stroke-width="2.6" stroke-linejoin="round"/>
+  <g transform="translate(78,44)"><line x1="-5" y1="-5" x2="5" y2="5" stroke="#E3A62A" stroke-width="2.6"/><line x1="5" y1="-5" x2="-5" y2="5" stroke="#E3A62A" stroke-width="2.6"/></g>
+</svg>

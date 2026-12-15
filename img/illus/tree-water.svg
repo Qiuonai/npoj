@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Sapling and a water drop">
+  <path d="M80 10C116 8 148 34 152 72C156 110 132 144 92 150C52 156 18 132 10 96C2 60 40 13 80 10Z" fill="#E4F0E7"/>
+  <path d="M28 116C56 108 104 108 132 116" fill="none" stroke="#0F4C45" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="round"/>
+  <line x1="78" y1="114" x2="78" y2="76" stroke="#17302B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M78 84C64 84 54 74 54 62C66 62 76 70 78 84Z" fill="#8FC7AE" stroke="#0F4C45" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M78 84C92 84 102 74 102 62C90 62 80 70 78 84Z" fill="#CFE5DA" stroke="#0F4C45" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M78 100C68 100 62 94 62 86C70 86 76 92 78 100Z" fill="#CFE5DA" stroke="#0F4C45" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M78 100C88 100 94 94 94 86C86 86 80 92 78 100Z" fill="#8FC7AE" stroke="#0F4C45" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M110 92C102 82 104 70 112 62C120 70 122 82 114 92C113 94 111 94 110 92Z" fill="#8FC7AE" stroke="#0F4C45" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M110 74L110 84" stroke="#FBF8F1" stroke-width="2.4" stroke-dasharray="3 4" stroke-linecap="round"/>
+  <path d="M92 118L92 128" stroke="#0F4C45" stroke-width="2.4" stroke-dasharray="4 4" stroke-linecap="round"/>
+  <path d="M62 120L62 128" stroke="#0F4C45" stroke-width="2.4" stroke-dasharray="4 4" stroke-linecap="round"/>
+  <g transform="translate(126,40)"><line x1="-6" y1="-6" x2="6" y2="6" stroke="#E3A62A" stroke-width="3"/><line x1="6" y1="-6" x2="-6" y2="6" stroke="#E3A62A" stroke-width="3"/></g>
+  <g transform="translate(34,50)"><line x1="-5" y1="-5" x2="5" y2="5" stroke="#8FC7AE" stroke-width="3"/><line x1="5" y1="-5" x2="-5" y2="5" stroke="#8FC7AE" stroke-width="3"/></g>
+</svg>

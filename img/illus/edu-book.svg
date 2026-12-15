@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Open book with a shapla flower growing from it">
+  <path d="M80 10C116 8 148 34 152 72C156 110 132 144 92 150C52 156 18 132 10 96C2 60 40 13 80 10Z" fill="#E4F0E7"/>
+  <path d="M80 96C66 84 46 80 24 82L24 44C46 42 66 46 80 58C94 46 114 42 136 44L136 82C114 80 94 84 80 96Z" fill="#FBF8F1" stroke="#0F4C45" stroke-width="3" stroke-dasharray="7 5" stroke-linejoin="round"/>
+  <g stroke="#0F4C45" stroke-width="2.2" stroke-dasharray="5 5" stroke-linecap="round">
+    <path d="M34 56C46 55 58 58 68 63"/>
+    <path d="M34 66C46 65 58 68 68 73"/>
+    <path d="M92 63C102 58 114 55 126 56"/>
+    <path d="M92 73C102 68 114 65 126 66"/>
+    <path d="M80 58L80 96"/>
+  </g>
+  <path d="M80 56C78 46 80 36 86 28" fill="none" stroke="#0F4C45" stroke-width="2.6" stroke-dasharray="5 4" stroke-linecap="round"/>
+  <g transform="translate(52,4) scale(0.28)">
+    <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(0 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="8" stroke-dasharray="16 12" stroke-linecap="round"/>
+    <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(45 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="8" stroke-dasharray="16 12" stroke-linecap="round"/>
+    <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(90 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="8" stroke-dasharray="16 12" stroke-linecap="round"/>
+    <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(135 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="8" stroke-dasharray="16 12" stroke-linecap="round"/>
+    <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(180 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="8" stroke-dasharray="16 12" stroke-linecap="round"/>
+    <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(225 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="8" stroke-dasharray="16 12" stroke-linecap="round"/>
+    <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(270 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="8" stroke-dasharray="16 12" stroke-linecap="round"/>
+    <path d="M60 56C46 44 44 22 60 6C76 22 74 44 60 56Z" transform="rotate(315 60 60)" fill="#FBF8F1" stroke="#0F4C45" stroke-width="8" stroke-dasharray="16 12" stroke-linecap="round"/>
+    <circle cx="60" cy="60" r="16" fill="#E3A62A"/>
+  </g>
+  <g stroke-linecap="round">
+    <g transform="translate(128,102)"><line x1="-6" y1="-6" x2="6" y2="6" stroke="#E3A62A" stroke-width="3"/><line x1="6" y1="-6" x2="-6" y2="6" stroke="#E3A62A" stroke-width="3"/></g>
+    <g transform="translate(30,110)"><line x1="-5" y1="-5" x2="5" y2="5" stroke="#8FC7AE" stroke-width="3"/><line x1="5" y1="-5" x2="-5" y2="5" stroke="#8FC7AE" stroke-width="3"/></g>
+  </g>
+</svg>
